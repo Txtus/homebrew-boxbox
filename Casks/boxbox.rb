@@ -1,6 +1,6 @@
 cask "boxbox" do
-  version "1.1.0"
-  sha256 "eaacf6cb4fc9e6bd169cf9ed9b683d15f0368d44f6da978d731ae1d3bfc0d5e9"
+  version "1.1.2"
+  sha256 "c318738fa5ead734bd4608f6dc674763dd59e0096d1df64ef4bc88190090b134"
 
   url "https://github.com/Txtus/boxbox-releases/releases/download/v#{version}/Boxbox-#{version}.dmg",
       verified: "github.com/Txtus/boxbox-releases/"
